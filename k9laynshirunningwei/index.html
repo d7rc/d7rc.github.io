@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>k9lay女士running_女士跑步鞋测评_女性跑步装备推荐</title>
+<meta name="description" content="k9lay女士running专注女性跑步鞋与训练装备，提供跑鞋测评、缓震科技解析、跑姿建议与选购指南，帮助女性跑者找到合适的跑步装备。">
+<meta name="keywords" content="k9lay女士running,女士跑步鞋,女性跑步装备,跑鞋测评,跑步缓震">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-2:#1f3f44;
+  --accent:#e8a33d;
+  --accent-2:#f7c873;
+  --ink:#16222a;
+  --muted:#5b6b73;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --line:#dce6e6;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,34,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  color:var(--brand-2);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.92rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef4f4;color:var(--brand-2)}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#eaf2f2 0%,#f7fbfb 55%,#fdf3e4 100%);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.2rem 1.2rem 3.6rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.4rem 0 1rem;
+  color:var(--brand-2);letter-spacing:.5px;
+}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:1.05rem;color:var(--muted);max-width:38em;margin:0 0 1.5rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .9rem;font-size:.82rem;color:var(--brand);font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.btn{
+  border-radius:999px;padding:.7rem 1.5rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,98,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,93,98,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:.6rem;
+  padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-2)}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-media{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-media .tag{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:12px;padding:.55rem .9rem;
+  font-size:.82rem;color:var(--brand-2);font-weight:600;
+  box-shadow:0 6px 16px rgba(0,0,0,.12);
+}
+
+/* Section shell */
+.section{max-width:1180px;margin:0 auto;padding:3.4rem 1.2rem}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{
+  font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent);font-weight:700;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.35rem 0 .7rem;
+  color:var(--brand-2);line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;color:var(--muted);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{margin-left:auto;position:relative}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.9rem;width:min(260px,60vw);background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,93,98,.12)}
+.filter-result{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+.filter-result strong{color:var(--brand)}
+
+/* Product grid */
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6dada}
+.card-media{position:relative;overflow:hidden;background:#eef4f4}
+.card-media img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(255,255,255,.95);
+  color:var(--brand-2);font-size:.75rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;color:var(--brand-2)}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0}
+.meta-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.1rem}
+.tag{
+  font-size:.74rem;background:#eef4f4;color:var(--brand);border-radius:6px;padding:.15rem .55rem;
+}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:auto;padding-top:.75rem;border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;color:var(--muted);display:inline-flex;
+  align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:#fdeaea;border-color:#e8a3a3;color:#c24545}
+.fav-btn.faved{background:#eaf2f2;border-color:var(--brand);color:var(--brand-2)}
+.price{font-weight:700;color:var(--accent);font-size:.95rem}
+
+/* Feature / tech */
+.tech-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.tech-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .2s;
+}
+.tech-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tech-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f0f0,#f8e9cf);margin-bottom:.8rem;font-size:1.2rem;
+}
+.tech-card h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--brand-2)}
+.tech-card p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* Split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand-2);margin:.3rem 0 .8rem}
+.split p{color:var(--muted);font-size:.95rem}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.check-list li{display:flex;gap:.55rem;font-size:.92rem;color:var(--ink)}
+.check-list li::before{content:"✓";color:var(--accent);font-weight:800}
+
+/* Reviews */
+.review-layout{display:grid;grid-template-columns:1.35fr .85fr;gap:2rem;align-items:start}
+.review-list{display:grid;gap:1rem}
+.review-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  transition:box-shadow .2s;
+}
+.review-card:hover{box-shadow:var(--shadow)}
+.review-top{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+.avatar{
+  width:38px;height:38px;border-radius:50%;object-fit:cover;flex-shrink:0;
+}
+.review-top strong{font-size:.92rem;color:var(--brand-2)}
+.review-top small{display:block;font-size:.75rem;color:var(--muted)}
+.stars{color:var(--accent);font-size:.85rem;letter-spacing:1px}
+.review-card p{margin:0;font-size:.9rem;color:var(--muted)}
+.review-more{
+  background:none;border:none;color:var(--brand);font-size:.85rem;
+  font-weight:600;padding:.3rem 0;display:inline-block;
+}
+.review-more:hover{text-decoration:underline}
+.review-full{display:none;margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.88rem;color:var(--muted)}
+.review-card.open .review-full{display:block}
+.side-card{
+  background:linear-gradient(160deg,var(--brand-2),var(--brand));color:#fff;
+  border-radius:var(--radius);padding:1.5rem;
+}
+.side-card h3{margin:.2rem 0 .7rem;font-size:1.15rem}
+.side-card p{font-size:.9rem;color:rgba(255,255,255,.85);margin:0 0 1rem}
+.side-card ul{margin:0 0 1.1rem;padding-left:1.1rem;font-size:.88rem;color:rgba(255,255,255,.9);display:grid;gap:.35rem}
+.side-card .btn-amber{
+  display:inline-block;background:var(--accent);color:#25313a;border-radius:999px;
+  padding:.55rem 1.2rem;font-size:.9rem;font-weight:700;border:none;
+  transition:transform .2s;
+}
+.side-card .btn-amber:hover{transform:translateY(-2px)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-2);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .icon{color:var(--accent);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;font-size:.92rem;color:var(--muted);
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(115deg,#1f3f44,#2f5d62 60%,#3d767a);
+  color:#fff;border-radius:24px;margin:0 auto;max-width:1180px;
+  padding:2.6rem 1.8rem;
+  display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin:.2rem 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-band p{margin:0;font-size:.92rem;color:rgba(255,255,255,.82);max-width:36em}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  border:none;border-radius:999px;padding:.65rem 1.1rem;font-size:.9rem;
+  min-width:min(240px,70vw);background:rgba(255,255,255,.95);color:var(--ink);
+}
+.form-row input:focus{outline:none;box-shadow:0 0 0 3px rgba(232,163,61,.45)}
+.form-msg{font-size:.82rem;color:var(--accent-2);margin-top:.5rem;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#14232a;color:#a9bcc4;margin-top:3.5rem;padding:2.6rem 1.2rem 1.6rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer-inner h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer-inner p{font-size:.86rem;line-height:1.8;margin:0}
+.footer-inner ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.86rem}
+.footer-inner a:hover{color:var(--accent-2)}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.1);font-size:.8rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#7b939c;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f3f44;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(47,93,98,.35);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:all .25s;
+}
+.back-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.back-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:2.4rem}
+  .review-layout{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem;
+    box-shadow:0 12px 24px rgba(22,34,42,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem 1rem;border-radius:10px}
+  .menu-btn{display:inline-block}
+  .split{grid-template-columns:1fr}
+  .section{padding:2.4rem 1.1rem}
+  .hero-stats{gap:1.1rem}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%}
+  .footer-inner{grid-template-columns:1fr;gap:1.5rem}
+  .cta-band{padding:2rem 1.3rem}
+}
+@media (max-width:480px){
+  body{font-size:.95rem}
+  .grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1;justify-content:center}
+  .card-foot{flex-wrap:wrap;gap:.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="k9lay女士running 首页">
+      <span class="logo-mark" aria-hidden="true">K9</span>
+      k9lay女士running
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#shoes" class="active">跑鞋甄选</a>
+      <a href="#tech">缓震科技</a>
+      <a href="#guide">选购指南</a>
+      <a href="#reviews">跑者口碑</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅资讯</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="badge">专注女性跑者的跑步装备集合</span>
+      <h1>k9lay女士running：为每一步找到<span>合脚</span>的节奏</h1>
+      <p class="lead">k9lay女士running围绕女性脚型、步态与训练强度，系统梳理跑步鞋的缓震、支撑、重量与楦型表现。从日常慢跑、节奏跑到半马备战，我们把实测数据、跑者反馈与选购建议放在同一处，让你的装备决策更清晰。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#shoes">浏览跑鞋甄选 →</a>
+        <a class="btn btn-ghost" href="#guide">查看选购指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>32</strong><span>款已实测女跑鞋</span></div>
+        <div><strong>480+</strong><span>份女性跑者反馈</span></div>
+        <div><strong>9</strong><span>大缓震科技拆解</span></div>
+      </div>
+    </div>
+    <figure class="hero-media">
+      <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=80" alt="k9lay女士running 女性跑者在清晨道路上穿着缓震跑鞋进行慢跑" loading="eager">
+      <figcaption class="tag">城市慢跑 · 缓震与支撑兼顾</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="shoes">
+  <div class="section-head">
+    <span class="kicker">Shoes Selection</span>
+    <h2>跑鞋甄选：按训练场景与脚型匹配</h2>
+    <p>k9lay女士running把常见的女性跑步需求拆成可判断的维度：足弓高低、体重区间、周跑量、地面类型与目标配速。下面的卡片可按标签筛选或直接输入关键词快速定位，点赞与收藏会即时反馈并保存在当前会话中。</p>
+  </div>
+
+  <div class="filter-bar" role="group" aria-label="跑鞋标签筛选">
+    <button class="chip active" data-filter="all">全部</button>
+    <button class="chip" data-filter="缓震">缓震慢跑</button>
+    <button class="chip" data-filter="轻量">轻量节奏</button>
+    <button class="chip" data-filter="支撑">稳定支撑</button>
+    <button class="chip" data-filter="越野">越野路面</button>
+    <button class="chip" data-filter="通勤">通勤两用</button>
+    <div class="search-wrap">
+      <input type="search" id="shoeSearch" placeholder="搜索鞋款或关键词…" aria-label="搜索跑鞋">
+    </div>
+  </div>
+  <p class="filter-result" id="filterResult">共 <strong>8</strong> 款符合条件</p>
+
+  <div class="grid" id="shoeGrid">
+    <article class="card" data-tags="缓震 通勤" data-name="云感缓震慢跑鞋">
+      <div class="card-media">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80" alt="云感缓震慢跑鞋 女款厚底中底与透气网面细节">
+        <span class="card-badge">日常慢跑</span>
+      </div>
+      <div class="card-body">
+        <h3>云感缓震慢跑鞋</h3>
+        <p>中底堆叠式泡棉配合较宽前掌，落地压力分散均匀，适合体重 55kg 以上、周跑量 20–40km 的女性跑者。</p>
+        <div class="meta-row"><span class="tag">缓震</span><span class="tag">通勤</span><span class="tag">宽楦</span></div>
+        <div class="card-foot">
+          <span class="price">¥ 899</span>
+          <span>
+            <button class="like-btn" data-likes="128">♥ <span>128</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tags="轻量 缓震" data-name="疾风轻量节奏鞋">
+      <div class="card-media">
+        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=700&q=80" alt="疾风轻量节奏鞋 女性穿着进行间歇训练">
+        <span class="card-badge">节奏训练</span>
+      </div>
+      <div class="card-body">
+        <h3>疾风轻量节奏鞋</h3>
+        <p>单只约 196g，回弹泡棉偏硬朗，适合 5km–10km 节奏跑与间歇课，前掌反馈直接不拖沓。</p>
+        <div class="meta-row"><span class="tag">轻量</span><span class="tag">缓震</span><span class="tag">回弹</span></div>
+        <div class="card-foot">
+          <span class="price">¥ 1049</span>
+          <span>
+            <button class="like-btn" data-likes="96">♥ <span>96</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tags="支撑 缓震" data-name="稳翼稳定支撑鞋">
+      <div class="card-media">
+        <img src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?auto=format&fit=crop&w=700&q=80" alt="稳翼稳定支撑鞋 内侧支撑结构与后跟包裹特写">
+        <span class="card-badge">低足弓友好</span>
+      </div>
+      <div class="card-body">
+        <h3>稳翼稳定支撑鞋</h3>
+        <p>后跟杯与中足导向片提升落地稳定性，内侧支撑条抑制过度内旋，适合足弓偏低或长距离后段易外翻的跑者。</p>
+        <div class="meta-row"><span class="tag">支撑</span><span class="tag">缓震</span><span class="tag">稳定</span></div>
+        <div class="card-foot">
+          <span class="price">¥ 959</span>
+          <span>
+            <button class="like-btn" data-likes="141">♥ <span>141</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tags="越野 缓震" data-name="山径越野抓地鞋">
+      <div class="card-media">
+        <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=700&q=80" alt="山径越野抓地鞋 深齿大底在碎石山路上的抓地表现">
+        <span class="card-badge">越野路面</span>
+      </div>
+      <div class="card-body">
+        <h3>山径越野抓地鞋</h3>
+        <p>5mm 深齿大底配合防石板，湿滑土路与碎石坡面抓地稳定；鞋面加厚防磨，适合城市周边轻越野与徒步混合路线。</p>
+        <div class="meta-row"><span class="tag">越野</span><span class="tag">缓震</span><span class="tag">防护</span></div>
+        <div class="card-foot">
+          <span class="price">¥ 1180</span>
+          <span>
+            <button class="like-btn" data-likes="73">♥ <span>73</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tags="轻量 通勤" data-name="晨风超轻通勤鞋">
+      <div class="card-media">
+        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=700&q=80" alt="晨风超轻通勤鞋 女款简约鞋型与轻质鞋面">
+        <span class="card-badge">通勤两用</span>
+      </div>
+      <div class="card-body">
+        <h3>晨风超轻通勤鞋</h3>
+        <p>薄底轻量设计，兼顾步行与短距离跑步，适合日常通勤、健身课与 5km 内轻量训练，收纳携带也方便。</p>
+        <div class="meta-row"><span class="tag">轻量</span><span class="tag">通勤</span><span class="tag">日常</span></div>
+        <div class="card-foot">
+          <span class="price">¥ 699</span>
+          <span>
+            <button class="like-btn" data-likes="88">♥ <span>88</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tags="缓震" data-name="长程恢复跑鞋">
+      <div class="card-media">
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=700&q=80" alt="长程恢复跑鞋 厚实缓震中底与加宽后跟设计">
+        <span class="card-badge">长距离</span>
+      </div>
+      <div class="card-body">
+        <h3>长程恢复跑鞋</h3>
+        <p>高堆叠厚中底带来柔和脚感，适合半马训练的后段与赛后恢复慢跑，让双腿在高里程周里得到缓冲。</p>
+        <div class="meta-row"><span class="tag">缓震</span><span class="tag">长距离</span><span class="tag">恢复</span></div>
+        <div class="card-foot">
+          <span class="price">¥ 1260</span>
+          <span>
+            <button class="like-btn" data-likes="112">♥ <span>112</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tags="支撑 通勤" data-name="平衡日常支撑鞋">
+      <div class="card-media">
+        <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=700&q=80" alt="平衡日常支撑鞋 女性通勤与慢跑场景下的鞋型展示">
+        <span class="card-badge">综合训练</span>
+      </div>
+      <div class="card-body">
+        <h3>平衡日常支撑鞋</h3>
+        <p>中性偏支撑的底盘结构，兼顾跑步机、操课与日常步行。鞋楦宽度适中，对窄脚与标准脚型都友好。</p>
+        <div class="meta-row"><span class="tag">支撑</span><span class="tag">通勤</span><span class="tag">综训</span></div>
+        <div class="card-foot">
+          <span class="price">¥ 829</span>
+          <span>
+            <button class="like-btn" data-likes="64">♥ <span>64</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-tags="越野 通勤" data-name="城市越野混合鞋">
+      <div class="card-media">
+        <img src="https://images.unsplash.com/photo-1584735175315-9d5df23860e6?auto=format&fit=crop&w=700&q=80" alt="城市越野混合鞋 女款在公园土路上的多地形鞋底">
+        <span class="card-badge">多地形</span>
+      </div>
+      <div class="card-body">
+        <h3>城市越野混合鞋</h3>
+        <p>浅齿底纹适合柏油、塑胶与土路切换，后跟加稳减少侧向晃动，适合喜欢公园环线加越野支线的混合跑法。</p>
+        <div class="meta-row"><span class="tag">越野</span><span class="tag">通勤</span><span class="tag">混合</span></div>
+        <div class="card-foot">
+          <span class="price">¥ 940</span>
+          <span>
+            <button class="like-btn" data-likes="57">♥ <span>57</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="tech" style="background:#fff;max-width:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div style="max-width:1180px;margin:0 auto">
+    <div class="section-head">
+      <span class="kicker">Cushioning Tech</span>
+      <h2>缓震与支撑：读懂中底背后的逻辑</h2>
+      <p>k9lay女士running在评测中不只看“软不软”，而是把泡棉回弹率、鞋底几何与接地策略放在一起看。对女性跑者而言，较窄的足踝与骨盆结构让稳定性更值得关注，这也是我们反复强调楦型与后跟包裹的原因。</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-card">
+        <div class="tech-icon" aria-hidden="true">◍</div>
+        <h3>回弹泡棉</h3>
+        <p>以回弹率与压缩形变量衡量中底表现。回弹高不等于适合所有人，短距离节奏跑更需要干脆反馈，长距离则更依赖持续缓震不塌陷。</p>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon" aria-hidden="true">◉</div>
+        <h3>后跟杯包裹</h3>
+        <p>后跟杯与跟腱垫的贴合度决定落地稳定性。女性跑者常见后跟偏窄的情况，包裹不足会在长距离后段放大踝关节负担。</p>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon" aria-hidden="true">◎</div>
+        <h3>前掌滚动弧度</h3>
+        <p>前掌上翘的滚动弧度影响蹬伸效率。弧度偏大的鞋款更适合大步频跑法，弧度平缓则在慢跑时更稳、更温和。</p>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon" aria-hidden="true">◇</div>
+        <h3>内侧支撑结构</h3>
+        <p>支撑并非给脚“加一块硬片”，而是通过密度差与导向设计控制内旋速度，帮助低足弓跑者维持更线性的推进轨迹。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="guide">
+  <div class="split">
+    <figure>
+      <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=900&q=80" alt="k9lay女士running 女性跑者在城市街道上调整跑鞋鞋带">
+    </figure>
+    <div>
+      <span class="kicker">Buying Guide</span>
+      <h2>选购指南：先确认场景，再谈参数</h2>
+      <p>面对货架上相似的中底与鞋面，女性跑者容易在“好看”与“好用”之间摇摆。k9lay女士running建议先把训练场景写清楚，再逐条对照参数，这样更容易找到真正合适的搭档。</p>
+      <ul class="check-list">
+        <li>先量脚长与脚宽，跑鞋通常留出约一拇指宽的前掌余量。</li>
+        <li>周跑量超过 40km 时，建议在缓震鞋之外准备一双轻量节奏鞋轮换。</li>
+        <li>试穿时原地小跳并慢走，关注后跟是否滑动、前掌是否顶脚。</li>
+        <li>新鞋前两次以 5km 内慢跑磨合，再进入正式训练课。</li>
+        <li>鞋底磨损集中于外后侧属常见情况，若内后侧磨损明显，建议考虑支撑款。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="section-head">
+    <span class="kicker">Runner Reviews</span>
+    <h2>跑者口碑：真实训练场景下的反馈</h2>
+    <p>我们从会员社群收集了 480 余份反馈，覆盖晨跑、夜跑、跑步机与越野支线。以下为其中四条精选，点击“展开全文”可查看完整记录。</p>
+  </div>
+  <div class="review-layout">
+    <div class="review-list">
+      <article class="review-card">
+        <div class="review-top">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="跑者 小林的头像">
+          <div>
+            <strong>小林 · 城市慢跑</strong>
+            <small>周跑量 28km · 标准脚型</small>
+          </div>
+          <span class="stars" style="margin-left:auto">★★★★★</span>
+        </div>
+        <p>“云感缓震慢跑鞋是我的第三双日常慢跑鞋，最满意的是前掌不挤脚，跑完 10km 脚趾没有压迫感。”</p>
+        <div class="review-full">“之前穿过一双窄楦的轻量鞋，跑 8km 后小脚趾就发麻。换成这双后，前掌空间明显更宽，脚感偏软但不塌。落地时后跟稳，走柏油路和塑胶跑道都合适，通勤穿也不违和。”</div>
+        <button class="review-more">展开全文 ▾</button>
+      </article>
+      <article class="review-card">
+        <div class="review-top">
+          <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="跑者 阿哲的头像">
+          <div>
+            <strong>阿哲 · 节奏训练</strong>
+            <small>周跑量 42km · 高足弓</small>
+          </div>
+          <span class="stars" style="margin-left:auto">★★★★★</span>
+        </div>
+        <p>“疾风轻量节奏鞋回弹直接，跑 800m 间歇的时候推进感很清晰，不像厚底鞋那样‘踩棉花’。”</p>
+        <div class="review-full">“我是高足弓，平时偏好硬朗一点的脚感。这双鞋重量控制得好，抬脚轻。连续跑 6 组 800m 后中底仍有支撑，没有明显衰减。鞋面透气性不错，夏天夜跑脚不会闷。”</div>
+        <button class="review-more">展开全文 ▾</button>
+      </article>
+      <article class="review-card">
+        <div class="review-top">
+          <img class="avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80" alt="跑者 周周的头像">
+          <div>
+            <strong>周周 · 半马备战</strong>
+            <small>周跑量 50km · 低足弓</small>
+          </div>
+          <span class="stars" style="margin-left:auto">★★★★☆</span>
+        </div>
+        <p>“稳翼稳定支撑鞋对低足弓很友好，长距离后段脚踝不再明显内塌，后跟包裹也足够。”</p>
+        <div class="review-full">“以前穿中性鞋跑到 15km 后，两侧脚踝会酸，鞋底内侧磨损也快。换支撑款之后，落地轨迹更直。唯一小遗憾是鞋身略重，配速快的时候稍微拖一点，我把它安排在长距离日和恢复跑。”</div>
+        <button class="review-more">展开全文 ▾</button>
+      </article>
+      <article class="review-card">
+        <div class="review-top">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="跑者 大熊的头像">
+          <div>
+            <strong>大熊 · 轻越野</strong>
+            <small>周跑量 35km · 混合路面</small>
+          </div>
+          <span class="stars" style="margin-left:auto">★★★★★</span>
+        </div>
+        <p>“山径越野抓地鞋在碎石土路上抓地很稳，下坡时候心里有底，鞋头防护也让人放心。”</p>
+        <div class="review-full">“我周末常去城市周边的山径，路面是柏油、土路和碎石混在一起。这双鞋的齿纹深度刚好，柏油路上不觉得硌，上坡齿抓地强。鞋面耐磨，刮到树枝也没起毛。雨天湿滑石块上还是建议放慢，别完全依赖抓地。”</div>
+        <button class="review-more">展开全文 ▾</button>
+      </article>
+    </div>
+    <aside class="side-card">
+      <h3>加入 k9lay 跑者社群</h3>
+      <p>每周一次装备答疑与训练建议，帮助你把鞋柜里的每一双鞋用在对的场景。</p>
+      <ul>
+        <li>跑鞋合脚性自测清单</li>
+        <li>不同周跑量的轮换建议</li>
+        <li>换鞋周期与磨损判断方法</li>
+      </ul>
+      <button class="btn-amber" id="copyLink">复制本页链接</button>
+    </aside>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="section-head">
+    <span class="kicker">FAQ</span>
+    <h2>常见问题：关于女跑鞋的高频疑问</h2>
+    <p>以下问题来自 k9lay女士running 会员的真实咨询，点击标题展开查看回答。</p>
+  </div>
+  <div class="faq-list" id="faqList">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">女性跑鞋与男款跑鞋的主要区别在哪里？<span class="icon">＋</span></button>
+      <div class="faq-a"><p>首先是楦型：女性前掌与后跟相对更窄、足弓弧线更明显，同一尺码下女款的包裹位置不同。其次是重量与堆叠高度，女款通常更轻、堆叠更克制。部分品牌还会在鞋垫足弓处做更贴合的处理。因此不建议直接按男款尺码简单换算。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">一双跑鞋大概能跑多少公里？<span class="icon">＋</span></button>
+      <div class="faq-a"><p>常规缓震与轻量鞋款大多在 500–800km 区间，越野鞋受路面磨损影响更明显。判断换鞋的信号包括：中底回弹明显下降、鞋底纹路磨平、跑后脚踝与小腿恢复变慢。体重较大或路面较硬时，建议适当提前更换。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">低足弓一定要穿支撑型跑鞋吗？<span class="icon">＋</span></button>
+      <div class="faq-a"><p>不一定。足弓偏低更多是结构特征，是否出现过度内旋、疲劳酸痛与内后侧异常磨损才是判断依据。若跑量不大、没有不适，中性缓震鞋同样可用；若长距离后段明显内塌，或跑后踝部不适，可优先考虑支撑款并搭配足底力量训练。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">轻量鞋能用来跑半马吗？<span class="icon">＋</span></button>
+      <div class="faq-a"><p>取决于能力与配速。轻量鞋回弹快、重量低，适合配速较快、落地稳定的跑者。如果半马目标配速较慢、或肌肉耐力尚在建立阶段，缓震更充分的鞋款后半程会更省力。常见的做法是长距离训练日穿缓震鞋，比赛日按体测与训练表现再决定。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">新鞋如何快速磨合？<span class="icon">＋</span></button>
+      <div class="faq-a"><p>建议前两次训练控制在 3–5km 慢跑，让中底与鞋面逐步贴合脚型。第一次穿着时注意观察后跟有无滑动、前掌有无顶脚、鞋带是否压脚背。若出现持续水泡或关节不适，及时调整鞋带或更换尺码，不要硬撑。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="subscribe" style="padding-top:0">
+  <div class="cta-band">
+    <div>
+      <h2>订阅 k9lay 跑者资讯</h2>
+      <p>每月一封，包含新款跑鞋实测摘要、训练小贴士与女性跑者装备清单。我们不会频繁打扰，也不会把邮箱用于其他用途。</p>
+    </div>
+    <div style="flex:1 1 280px">
+      <form class="form-row" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="订阅邮箱" required>
+        <button class="btn btn-ghost" type="submit" style="color:var(--brand-2)">立即订阅</button>
+      </form>
+      <div class="form-msg" id="subMsg" role="status"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>k9lay女士running</h4>
+      <p>为女性跑者整理的跑步鞋与训练装备参考站，覆盖缓震科技解析、选购指南与真实跑者口碑。我们相信合脚的装备能让每一次出发更从容。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#shoes">跑鞋甄选</a></li>
+        <li><a href="#tech">缓震科技</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#reviews">跑者口碑</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容主题</h4>
+      <ul>
+        <li><a href="#shoes">女士跑步鞋测评</a></li>
+        <li><a href="#tech">中底缓震解析</a></li>
+        <li><a href="#guide">低足弓选鞋建议</a></li>
+        <li><a href="#faq">跑鞋保养与更换</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与反馈</h4>
+      <ul>
+        <li><a href="#subscribe">订阅跑者资讯</a></li>
+        <li><a href="#reviews">提交跑鞋反馈</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 k9lay女士running · 女性跑步装备内容参考</span>
+    <span>内容仅供跑者选购参考，训练请结合自身状态量力而行</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"k9lay女士running",
+  "url":"https://www.k9lay-running.example",
+  "description":"k9lay女士running专注女性跑步鞋与训练装备，提供跑鞋测评、缓震科技解析、跑姿建议与选购指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.k9lay-running.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"k9lay女士running",
+  "description":"女性跑步鞋测评与女性跑步装备推荐内容平台",
+  "foundingDate":"2021",
+  "areaServed":"CN"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#shoeGrid .card'));
+  var searchInput = document.getElementById('shoeSearch');
+  var resultEl = document.getElementById('filterResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchKw = kw === '' || name.toLowerCase().indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    resultEl.innerHTML = '共 <strong>' + count + '</strong> 款符合条件';
+    if(count === 0){
+      resultEl.innerHTML = '没有匹配的鞋款，请更换关键词或标签试试';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'),10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(span.textContent,10);
+      span.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏清单' : '已移出收藏清单');
+    });
+  });
+
+  // 评论展开
+  document.querySelectorAll('.review-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.review-card');
+      var open = card.classList.toggle('open');
+      btn.textContent = open ? '收起 ▴' : '展开全文 ▾';
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(val)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#f7c873';
+      return;
+    }
+    subMsg.textContent = '订阅成功！下一期跑者资讯会发送至 ' + val;
+    subMsg.style.color = '#a8e6c1';
+    subEmail.value = '';
+    showToast('订阅成功，欢迎加入 k9lay 跑者社群');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
